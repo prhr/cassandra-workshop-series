@@ -36,7 +36,7 @@
     <!-- ThirdParty library -->
     <spring.version>5.0.8.RELEASE</spring.version>
     <spring-boot.version>2.0.3.RELEASE</spring-boot.version>
-    <logback.version>1.2.3</logback.version>
+    <logback.version>1.5.33</logback.version>
     <jackson-dataformat.version>2.9.6</jackson-dataformat.version>
     <camel.version>2.22.0</camel.version>
     <kafka-connect.version>0.11.0.0</kafka-connect.version>
